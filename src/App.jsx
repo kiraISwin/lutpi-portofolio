@@ -143,9 +143,6 @@ export default function App() {
             }}
             className="w-full h-full object-cover object-top"
           />
-          <div className="absolute inset-0 flex flex-col items-center justify-center p-6 text-center pointer-events-none">
-            <span className="font-script text-7xl text-white/25">Luthfi</span>
-          </div>
         </motion.div>
 
         {/* Bottom Script Name + Bio */}
