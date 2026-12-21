@@ -160,10 +160,11 @@ export default function App() {
             <div className="font-script text-6xl md:text-8xl text-[#c1121f] leading-none -mb-3">
               Luthfi
             </div>
-            <p className="text-xs md:text-[13px] text-white/80 leading-relaxed">
-              Mahasiswa Teknologi Informasi Telkom University Jakarta dengan
-              pengalaman di pengembangan full-stack web, jaringan komputer,
-              keamanan informasi, serta prototipe IoT berbasis ESP32.
+            <p className="text-sm md:text-base text-white/80 leading-relaxed text-justify mt-4 max-w-md ml-auto">
+              IT Undergraduate di Telkom University Jakarta berlatar belakang
+              SMK TKJ. Berfokus pada Computer Networking, Cloud Infrastructure,
+              dan Cybersecurity—sambil membangun aplikasi web full-stack serta
+              prototipe IoT berbasis ESP32.
             </p>
           </motion.div>
         </div>
@@ -189,16 +190,17 @@ export default function App() {
               I&apos;m Luthfi
             </div>
 
-            <p className="text-sm md:text-[15px] leading-relaxed text-white/90 max-w-lg mb-8">
-              Saya <strong>Luthfi Fadlurrahman Rabbani</strong>, mahasiswa
-              Program Studi Teknologi Informasi di{" "}
-              <strong>Telkom University Jakarta (2024–Sekarang)</strong> dan
-              alumni <strong>SMK Citra Negara — TKJ (2021–2024)</strong>.
-              Berpengalaman PKL di{" "}
-              <strong>Kantor SAMSAT Depok (2022–2023)</strong> dan menjadi
-              Panitia <strong>First Meet Angkatan 2025 Divisi PDD</strong>.
-              Dikenal disiplin, komunikatif, mudah beradaptasi, dan terbiasa
-              bekerja di bawah tekanan.
+            <p className="text-sm md:text-base text-white/80 leading-relaxed text-justify max-w-2xl">
+              Saya Luthfi Fadlurrahman Rabbani, mahasiswa Teknologi Informasi di
+              Telkom University Jakarta (2024) dan lulusan SMK Teknik Komputer
+              dan Jaringan. Memiliki pengalaman langsung menangani administrasi
+              serta troubleshooting perangkat saat PKL di Kantor SAMSAT Depok,
+              dan aktif membangun berbagai proyek mulai dari aplikasi helpdesk
+              internal (Wired — Laravel 11 & MySQL), web interaktif berbasis
+              React dan Supabase, hingga prototipe solar tracker IoT (ESP32).
+              Saat ini saya memperdalam Computer Networking, Google Cloud
+              Platform, dan keamanan siber untuk merancang infrastruktur serta
+              sistem yang andal dan aman.
             </p>
           </div>
 
