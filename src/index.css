@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+  max-width: none !important;
+  display: block;
+  overflow-x: hidden;
+  background-color: #080808;
+  color: #f5f5f5;
+  font-family: "Inter", sans-serif;
+  scroll-behavior: smooth;
+}
+
+.font-display {
+  font-family: "Archivo Black", sans-serif;
+}
+
+.font-script {
+  font-family: "Pinyon Script", cursive;
+}
+
+.text-outline {
+  color: transparent;
+  -webkit-text-stroke: 1.5px rgba(255, 255, 255, 0.22);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #080808;
+}
+::-webkit-scrollbar-thumb {
+  background: #8f0910;
+  border-radius: 9999px;
+}
