@@ -33,7 +33,7 @@ const PROJECTS = [
   },
   {
     num: "03",
-    title: "bday-lutpi",
+    title: "bday lutpi",
     subtitle: "Interactive Web & Supabase",
     desc: "Web ucapan ulang tahun interaktif yang dirancang dengan gaya neo-brutalism dan editorial. Menggunakan Supabase sebagai backend serverless untuk menyimpan pesan secara real-time, animasi Lottie, proteksi sanitasi XSS, dan di-deploy cepat di Vercel.",
     link: "https://github.com/kiraISwin",
@@ -52,6 +52,34 @@ const PROJECTS = [
     icon: Shield,
     tags: ["Kali Linux", "DVWA", "Security", "Sanitization"],
     image: "/xss.png",
+  },
+];
+
+const CERTIFICATES = [
+  {
+    title: "Belajar Prinsip Pemrograman SOLID",
+    issuer: "Dicoding Indonesia",
+    year: "2026",
+    image: "/certifdicoding.jpg",
+  },
+  {
+    title: "Classical Cryptography",
+    issuer: "Cyber Academy",
+    year: "2026",
+    image: "/certifcyberacademy.jpg",
+  },
+  {
+    title: "Information Security Fundamentals",
+    issuer: "Cyber Academy",
+    year: "2026",
+    image: "/certifcyberfundamentals.jpg",
+  },
+  {
+    title:
+      "Exam Prep Summary: AWS Certified Advanced Networking - Specialty (ANS-C01)",
+    issuer: "AWS Training & Certification",
+    year: "2025",
+    image: "/certifaws.jpg",
   },
 ];
 
@@ -157,13 +185,14 @@ export default function App() {
             transition={{ duration: 0.8, delay: 0.25 }}
             className="max-w-sm text-right ml-auto"
           >
-            <div className="font-script text-6xl md:text-8xl text-[#c1121f] leading-none -mb-3">
-              Luthfi
+            <div className="font-display font-normal text-2xl sm:text-3xl md:text-4xl text-[#c1121f] uppercase tracking-wide leading-tight">
+              Luthfi Fadlurrahman Rabbani
             </div>
+
             <p className="text-sm md:text-base text-white/80 leading-relaxed text-justify mt-4 max-w-md ml-auto">
               IT Undergraduate di Telkom University Jakarta berlatar belakang
               SMK TKJ. Berfokus pada Computer Networking, Cloud Infrastructure,
-              dan Cybersecurity—sambil membangun aplikasi web full-stack serta
+              dan Cybersecurity serta membangun aplikasi web full-stack serta
               prototipe IoT berbasis ESP32.
             </p>
           </motion.div>
@@ -186,7 +215,7 @@ export default function App() {
             <h2 className="font-display text-4xl md:text-6xl uppercase tracking-tight leading-none">
               INTRODUCTION
             </h2>
-            <div className="font-script text-6xl md:text-7xl text-white/95 -mt-4 ml-12 mb-8">
+            <div className="font-display text-6xl md:text-7xl text-white/95 -mt-4 ml-12 mb-8">
               I&apos;m Luthfi
             </div>
 
@@ -196,11 +225,11 @@ export default function App() {
               dan Jaringan. Memiliki pengalaman langsung menangani administrasi
               serta troubleshooting perangkat saat PKL di Kantor SAMSAT Depok,
               dan aktif membangun berbagai proyek mulai dari aplikasi helpdesk
-              internal (Wired — Laravel 11 & MySQL), web interaktif berbasis
-              React dan Supabase, hingga prototipe solar tracker IoT (ESP32).
-              Saat ini saya memperdalam Computer Networking, Google Cloud
-              Platform, dan keamanan siber untuk merancang infrastruktur serta
-              sistem yang andal dan aman.
+              internal (Wired Laravel 11 & MySQL), web interaktif berbasis React
+              dan Supabase, hingga prototipe solar tracker IoT (ESP32). Saat ini
+              saya memperdalam Computer Networking, Google Cloud Platform, dan
+              keamanan siber untuk merancang infrastruktur serta sistem yang
+              andal dan aman.
             </p>
           </div>
 
@@ -213,15 +242,6 @@ export default function App() {
               <p className="text-white/95 leading-relaxed">
                 SQL (MySQL/MariaDB), Cisco Packet Tracer, TCP/IP, VLAN, Routing,
                 Troubleshooting Hardware &amp; Software, MS Office.
-              </p>
-            </div>
-            <div>
-              <div className="uppercase tracking-[0.2em] text-white/60 mb-1">
-                Certifications (2025)
-              </div>
-              <p className="text-white/95 leading-relaxed">
-                AWS Certified Advanced Networking • Cyber Academy Classical
-                Cryptography • Information Security • Dicoding SOLID.
               </p>
             </div>
           </div>
@@ -250,7 +270,7 @@ export default function App() {
               <div>
                 <div className="font-display text-2xl text-white">2024</div>
                 <div className="text-xs text-white/85 mt-1">
-                  Telkom University Jakarta — Teknologi Informasi
+                  Telkom University Jakarta Teknologi Informasi
                 </div>
               </div>
             </div>
@@ -300,21 +320,31 @@ export default function App() {
                   Innovillage 2025
                 </div>
                 <div className="text-xs text-white/85 mt-1">
-                  BundaCare — Konsep Aplikasi Digital Posyandu
+                  BundaCare Konsep Aplikasi Digital Posyandu
                 </div>
               </div>
             </div>
           </div>
 
-          <div className="bg-[#161616] border border-white/10 p-6 flex flex-col justify-between">
-            <span className="text-[10px] font-mono uppercase tracking-[0.2em] text-white/40">
-              Infrastructure
-            </span>
-            <div>
-              <div className="font-display text-xl text-white">Lab SMK</div>
-              <div className="text-xs text-white/70 mt-1">
+          <div className="relative overflow-hidden bg-[#141414] border border-white/10 p-6 flex flex-col justify-between min-h-[320px]">
+            <img
+              src="/labsmk.jpeg"
+              alt="Lab SMK Citra Negara"
+              className="absolute inset-0 w-full h-full object-cover opacity-60"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-black/30" />
+
+            <div className="relative z-10 text-[10px] font-mono uppercase tracking-[0.2em] text-white/70">
+              INFRASTRUCTURE
+            </div>
+
+            <div className="relative z-10">
+              <h3 className="font-display text-2xl md:text-3xl text-white">
+                Lab SMK
+              </h3>
+              <p className="text-sm text-white/70 mt-1">
                 Infrastruktur Jaringan SMK Citra Negara
-              </div>
+              </p>
             </div>
           </div>
         </motion.div>
@@ -344,7 +374,7 @@ export default function App() {
                 <span className="font-display text-5xl sm:text-7xl md:text-8xl text-outline uppercase tracking-tighter block leading-none">
                   PROJECT {proj.num}
                 </span>
-                <span className="font-script text-4xl sm:text-6xl text-white absolute left-2 -bottom-2 md:-bottom-3">
+                <span className="font-display text-4xl sm:text-6xl text-white absolute left-2 -bottom-2 md:-bottom-3">
                   {proj.title}
                 </span>
               </div>
@@ -353,7 +383,7 @@ export default function App() {
                 {proj.subtitle}
               </div>
 
-              <p className="text-sm md:text-[15px] text-white/75 leading-relaxed max-w-lg mb-8">
+              <p className="text-sm text-white/80 leading-relaxed text-justify">
                 {proj.desc}
               </p>
 
@@ -418,9 +448,52 @@ export default function App() {
         );
       })}
 
+      <section
+        id="certificates"
+        className="min-h-screen bg-[#0a0a0a] border-t border-white/10 px-6 md:px-16 py-20 flex flex-col justify-center"
+      >
+        <div className="mb-12">
+          <div className="text-[10px] font-mono uppercase tracking-[0.25em] text-[#c1121f] mb-2">
+            Credentials
+          </div>
+          <h2 className="font-display text-4xl md:text-6xl text-white uppercase tracking-tight">
+            Certificates
+          </h2>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {CERTIFICATES.map((cert, idx) => (
+            <div
+              key={idx}
+              className="bg-[#161616] border border-white/10 overflow-hidden group flex flex-col"
+            >
+              <div className="relative aspect-[4/3] bg-black/40 overflow-hidden border-b border-white/10">
+                <img
+                  src={cert.image}
+                  alt={cert.title}
+                  className="w-full h-full object-contain p-2 group-hover:scale-105 transition duration-500"
+                />
+              </div>
+
+              <div className="p-5 flex flex-col justify-between flex-1">
+                <div>
+                  <div className="text-[10px] font-mono uppercase tracking-[0.2em] text-white/50">
+                    {cert.issuer} • {cert.year}
+                  </div>
+                  <div className="font-display text-lg text-white mt-1 leading-snug">
+                    {cert.title}
+                  </div>
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
       {/* =========================================
           SLIDE 7: LET'S WORK TOGETHER (SOCIALS)
       ========================================== */}
+
       <section
         id="contact"
         className="w-full min-h-[80vh] bg-[#080808] grid grid-cols-1 lg:grid-cols-12 items-center px-8 md:px-16 py-20 gap-12"
@@ -428,8 +501,8 @@ export default function App() {
         <motion.div {...slideUp} className="lg:col-span-6">
           <div className="text-4xl md:text-6xl font-display leading-none uppercase">
             Let&apos;s{" "}
-            <span className="font-script normal-case text-6xl md:text-7xl text-[#c1121f] font-normal mx-1">
-              work
+            <span className="font-display normal-case text-6xl md:text-7xl text-[#c1121f] font-normal mx-1">
+              WORK
             </span>
           </div>
           <div className="text-4xl md:text-7xl font-display uppercase tracking-tight mb-10">
